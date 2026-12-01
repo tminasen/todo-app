@@ -3,9 +3,9 @@ import net.ltgt.gradle.errorprone.errorprone
 
 plugins {
 	java
-	id("org.springframework.boot") version "4.1.2"
+	id("org.springframework.boot") version "4.2.0"
 	id("io.spring.dependency-management") version "1.1.7"
-	id("net.ltgt.errorprone") version "5.1.1"
+	id("net.ltgt.errorprone") version "5.2.0"
 }
 
 group = "dev.tminasen"
@@ -28,9 +28,9 @@ dependencies {
 	implementation("org.springframework.boot:spring-boot-starter-validation")
 	implementation("org.springframework.boot:spring-boot-starter-webmvc")
 	implementation("org.flywaydb:flyway-database-postgresql")
-	implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.1.1")
-	errorprone("com.google.errorprone:error_prone_core:2.51.0")
-	errorprone("com.uber.nullaway:nullaway:0.14.3")
+	implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1")
+	errorprone("com.google.errorprone:error_prone_core:2.53.0")
+	errorprone("com.uber.nullaway:nullaway:0.14.4")
 	developmentOnly("org.springframework.boot:spring-boot-devtools")
 	developmentOnly("org.springframework.boot:spring-boot-docker-compose")
 	runtimeOnly("org.postgresql:postgresql")
